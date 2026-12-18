@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jamby C. Dio - Resume</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #eef2f6;
+      color: #1e293b;
+      padding: 20px 12px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .card {
+      background-color: #ffffff;
+      width: 100%;
+      max-width: 540px;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .header {
+      background-color: #14366b;
+      color: #ffffff;
+      text-align: center;
+      padding: 35px 20px;
+    }
+
+    .profile-pic {
+      display: block;
+      width: 105px;
+      height: 105px;
+      aspect-ratio: 1 / 1;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      border: 3px solid #ffffff;
+      margin: 0 auto 14px;
+      background-color: #cbd5e1;
+    }
+
+    .header h1 {
+      font-size: 22px;
+      margin-bottom: 5px;
+    }
+
+    .header .degree {
+      font-size: 14px;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+
+    .header .school {
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+
+    .content {
+      padding: 25px 20px;
+    }
+
+    .section {
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-size: 12px;
+      font-weight: bold;
+      text-transform: uppercase;
+      color: #14366b;
+      margin-bottom: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    .about-text {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #334155;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    td {
+      padding: 9px 4px;
+      border-bottom: 1px solid #f1f5f9;
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .label {
+      color: #64748b;
+      font-weight: bold;
+      width: 38%;
+    }
+
+    .value {
+      color: #1e293b;
+      width: 62%;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge {
+      background-color: #f1f5f9;
+      color: #1e293b;
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 6px;
+    }
+
+    .sub-label {
+      font-size: 13px;
+      font-weight: bold;
+      color: #475569;
+      margin: 10px 0 8px;
+    }
+
+    .achievement-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 14px;
+    }
+
+    .medal {
+      font-size: 26px;
+    }
+
+    .achievement-title {
+      font-size: 14px;
+      font-weight: bold;
+      color: #1e293b;
+      margin-bottom: 2px;
+    }
+
+    .achievement-sub {
+      font-size: 12px;
+      color: #64748b;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 25px;
+    }
+
+    .btn {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: bold;
+      padding: 12px 10px;
+      border-radius: 8px;
+    }
+
+    .btn-primary {
+      background-color: #14366b;
+      color: #ffffff;
+    }
+
+    .btn-outline {
+      background-color: #ffffff;
+      color: #1e293b;
+      border: 1px solid #cbd5e1;
+    }
+
+    .footer {
+      border-top: 1px solid #f1f5f9;
+      text-align: center;
+      padding: 15px;
+      font-size: 12px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="header">
+      <img src="profile.jpg" alt="Jamby C. Dio" class="profile-pic">
+      <h1>Jamby C. Dio</h1>
+      <p class="degree">Bachelor of Science in Information Technology</p>
+      <p class="school">Sorsogon State University &bull; Bulan Campus</p>
+    </div>
+
+    <div class="content">
+      <div class="section">
+        <div class="section-title">About Me</div>
+        <p class="about-text">
+          Information Technology student with foundational skills in HTML, CSS, and Python. Focused on building clean, functional websites and continuously expanding technical knowledge in networking and cybersecurity.
+        </p>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Academic &amp; Contact Information</div>
+        <table>
+          <tr>
+            <td class="label">Full Name</td>
+            <td class="value">Jamby C. Dio</td>
+          </tr>
+          <tr>
+            <td class="label">Program &amp; Section</td>
+            <td class="value">BSIT 1-1</td>
+          </tr>
+          <tr>
+            <td class="label">Year Level / Status</td>
+            <td class="value">1st Year (2026 &ndash; Present)</td>
+          </tr>
+          <tr>
+            <td class="label">Institution</td>
+            <td class="value">Sorsogon State University - Bulan Campus</td>
+          </tr>
+          <tr>
+            <td class="label">Address</td>
+            <td class="value">Osiao, Bacon District, Sorsogon City</td>
+          </tr>
+          <tr>
+            <td class="label">Email Address</td>
+            <td class="value">jambydio610@gmail.com</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Skills</div>
+        <div class="badges">
+          <span class="badge">HTML</span>
+          <span class="badge">CSS</span>
+          <span class="badge">Python</span>
+          <span class="badge">Communication</span>
+          <span class="badge">Teamwork</span>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Achievements &amp; Certifications</div>
+        <div class="achievement-box">
+          <span class="medal">🏅</span>
+          <div>
+            <div class="achievement-title">Computer Systems Servicing NC II Passer</div>
+            <div class="achievement-sub">TESDA National Certificate II</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Interests &amp; Hobbies</div>
+        <div class="sub-label">Areas of Interest</div>
+        <div class="badges">
+          <span class="badge">Cybersecurity</span>
+          <span class="badge">Networking</span>
+          <span class="badge">Web Development</span>
+        </div>
+        <div class="sub-label">Hobby</div>
+        <div class="badges">
+          <span class="badge">♞ Playing Chess</span>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a href="https://facebook.com" target="_blank" class="btn btn-primary">Connect on Facebook</a>
+        <a href="mailto:jambydio610@gmail.com" class="btn btn-outline">Send Email</a>
+      </div>
+    </div>
+
+    <div class="footer">
+      &copy; 2026 Jamby C. Dio &bull; Sorsogon State University - Bulan Campus
+    </div>
+  </div>
+
+</body>
+</html>
